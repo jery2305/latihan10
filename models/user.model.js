@@ -34,7 +34,12 @@ const User = {
     // Delete user
     delete: (id, callback) => {
         db.query('DELETE FROM users WHERE id = ?', [id], callback);
-    }
+    },
+
+    // GET user by email (for authentication)
+    findByEmail: (email, callback) => {
+        db.query('SELECT * FROM users WHERE email = ?', [email], callback);
+    },
 
 };
 

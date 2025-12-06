@@ -7,7 +7,7 @@ const {
     deleteProduct
 } = require("../controllers/products.controller.js");
 
-const { authBearer } = require("../middlewares/auth.middleware.js");
+const authBearer = require("../middlewares/auth.middleware.js");
 
 const router = express.Router();
 

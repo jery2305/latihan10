@@ -5,7 +5,7 @@ const db = mysql.createConnection({
     host: 'localhost',
     user: 'root',
     password: '',   // isi kalau MySQL kamu pakai password
-    database: 'pweb'
+    database: 'dbpraktikum'
 });
 
 // Coba koneksi
